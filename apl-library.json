@@ -1,0 +1,20 @@
+{
+  "name": "nvidia_nvimgcodec_cu12",
+  "package": "nvidia-nvimgcodec-cu12",
+  "version": "1.0.0",
+  "title": "مكتبة nvidia_nvimgcodec_cu12 — مكتبة nvidia للغة APL للغة APL",
+  "description": "مكتبة nvidia للغة APL. كلمات عربية للغة APL تلف حزمة nvidia.",
+  "entry": "nvidia_nvimgcodec_cu12_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nvidia-nvimgcodec-cu12"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nvidia_nvimgcodec_cu12"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nvidia_nvimgcodec_cu12"
+}
