@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة nvidia_nvimgcodec_cu12 للغة APL
 
 مكتبة nvidia للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nvidia`.
